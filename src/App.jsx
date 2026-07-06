@@ -12,7 +12,7 @@ import StorePage from './component/Pages/StorePage.jsx'
 import IpadPage from './component/Pages/IpadPage.jsx'
 import MacPage from './component/Pages/MacPage.jsx'
 import NotFoundpage from './component/NotFoundpage.jsx'
-import Videos from './component/videos.jsx'
+import Videos from './component/Videos.jsx'
 
 
 function App() {
