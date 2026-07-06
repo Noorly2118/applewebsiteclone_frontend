@@ -1,6 +1,6 @@
 import React from 'react'
 import Index from './component/index.jsx'
-import Section1 from './component/section1.jsx'
+import Section1 from './component/Section1.jsx'
 import Section2 from './component/Section2.jsx'
 import Slide from './component/Slide.jsx'
 import Slide2 from './component/Slide2.jsx'
