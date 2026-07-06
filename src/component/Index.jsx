@@ -26,9 +26,6 @@ function index() {
               <a href=''> Entertainment</a>
               <a href=''> Accessories</a>
               <a href=''> Support</a>
-{/* <li> href=''
-  <Link to="/videos">Video</Link>
-</li> */}
 
             </ul>
           </li>
