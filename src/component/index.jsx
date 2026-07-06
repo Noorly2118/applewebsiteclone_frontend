@@ -14,7 +14,7 @@ function index() {
           </li>
           <li>
             <ul className="flex mt-[16px] text-[12px] gap-[35px] justify-between max-w-[1024px] mx-auto hidden lg:flex">
-              <a href="/videos">Video</a>
+              {/* <a href="/videos">Video</a> */}
               <a href='/store'> Store</a>
               <a href='/Mac'> Mac</a>
               <a href='/ipad'> iPad</a>
